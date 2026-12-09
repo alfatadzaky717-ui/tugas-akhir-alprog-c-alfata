@@ -103,7 +103,7 @@ Kemudian jalankan program:
 ./main
 ```
 
-Untuk Windows, jika file hasil kompilasi bernama `reminder.exe`, jalankan:
+Untuk Windows, jika file hasil kompilasi bernama `main.exe`, jalankan:
 
 ```
 .\main.exe
@@ -116,16 +116,16 @@ Sesuaikan perintah tersebut dengan compiler dan lingkungan yang benar-benar digu
 Dokumentasi tugas akhir dapat dilihat melalui file berikut:
 
 - [Usulan Masalah](docs/usulan-masalah.md)
-- [Rancangan dan Progres](docs/rancangan.md)
+- [Rancangan dan Progres](docs/rancangan.pdf)
 - [Laporan Akhir](docs/laporan.md)
-- [Pengujian Program](docs/pengujian.md)
+- [Pengujian Program](docs/pengujian.pdf)
 - [Catatan Proses](docs/catatan-proses.md)
 - [Penggunaan AI](docs/penggunaan-ai.md)
 
-## 8. Video Presentasi dan Github
+## 8.Link Video Presentasi dan Repo
 
-- **Link Video: https://youtu.be/71aBCVgfLwU?si=DBBjJwP0QjvqQ9Bn** 
-- **Link Github: https://github.com/alfatadzaky717-ui/tugas-akhir-alprog-c-alfata.git**
+- **Video: https://youtu.be/71aBCVgfLwU?si=DBBjJwP0QjvqQ9Bn** 
+- **Repo: https://github.com/alfatadzaky717-ui/tugas-akhir-alprog-c-alfata.git**
 
 Video presentasi berisi penjelasan masalah, demonstrasi fitur program, penerapan konsep pemrograman C, serta kendala dan solusi selama proses pengerjaan.
 
