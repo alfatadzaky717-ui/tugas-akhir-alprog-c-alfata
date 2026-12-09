@@ -58,6 +58,7 @@ Konsep yang diterapkan dalam program ini meliputi:
 | Bubble Sort | Mengurutkan tugas berdasarkan tenggat waktu. |
 | Linear Search | Mencari tugas berdasarkan nama tugas. |
 
+
 ### Daftar Fungsi
 
 | Nama Fungsi | Tanggung Jawab |
@@ -93,19 +94,19 @@ Program menggunakan array `daftarTugas` dengan kapasitas maksimal 20 data dan me
 Jika menggunakan GCC pada terminal:
 
 ```bash
-gcc src/main.c -o reminder
+gcc src/main.c -o main
 ```
 
 Kemudian jalankan program:
 
-```bash
-./reminder
+```
+./main
 ```
 
 Untuk Windows, jika file hasil kompilasi bernama `reminder.exe`, jalankan:
 
-```bash
-.\reminder.exe
+```
+.\main.exe
 ```
 
 Sesuaikan perintah tersebut dengan compiler dan lingkungan yang benar-benar digunakan.
