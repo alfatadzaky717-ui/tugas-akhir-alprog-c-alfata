@@ -11,7 +11,7 @@ Bagian yang terpengaruh adalah membuat metode sorting dan searching pada proses 
 AI digunakan sebagai pendamping belajar, bukan sebagai pengganti seluruh proses analisis, implementasi, dan pemahaman program. Saya tetap melakukan penyusunan kode, perubahan, dan pemeriksaan terhadap program yang dikembangkan.
 
 # B. Penggunaan AI dalam pengerjaannya 
-Dalam proses pengerjaan proyek akhir **Smart Student Reminder System**, saya menggunakan ChatGPT sebagai sarana untuk membantu memahami materi Algoritma dan Pemrograman C. Penggunaan AI lebih difokuskan pada pembelajaran konsep, penyelesaian kendala pemrograman, dan pengembangan rancangan program.
+Dalam proses pengerjaan proyek akhir **Student Task and Reminder System**, saya menggunakan ChatGPT sebagai sarana untuk membantu memahami materi Algoritma dan Pemrograman C. Penggunaan AI lebih difokuskan pada pembelajaran konsep, penyelesaian kendala pemrograman, dan pengembangan rancangan program.
 
 Beberapa bantuan AI yang digunakan selama pengerjaan proyek adalah sebagai berikut.
 
